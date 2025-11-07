@@ -6,6 +6,7 @@ import logging
 import time
 import sys
 from datetime import datetime
+from typing import Dict
 import config
 from database import TradingDatabase
 from modules import (
