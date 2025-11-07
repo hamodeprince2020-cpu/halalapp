@@ -18,7 +18,8 @@ class BybitConnection:
         self.max_retries = 3
         self.retry_delay = 5  # ثواني
         
-        logger.info(f'🔧 تهيئة الاتصال بـ Bybit ({'Testnet' if self.testnet else 'Mainnet'})')
+        mode = 'Testnet' if self.testnet else 'Mainnet'
+        logger.info(f'🔧 تهيئة الاتصال بـ Bybit ({mode})')
     
     def connect(self) -> bool:
         """إنشاء اتصال آمن مع Bybit"""
